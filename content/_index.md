@@ -18,7 +18,7 @@ chapter: false
 
 &emsp; **Major:** Information Technology
 
-&emsp; **Class:** DCT1225
+&emsp; **Class:** DCT1224
 
 &emsp; **Internship Company:** Amazon Web Services Vietnam Company Limited
 
