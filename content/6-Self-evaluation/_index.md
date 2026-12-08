@@ -6,11 +6,11 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During the First Cloud AI Journey Workforce Bootcamp, I led a team of five on RideNow, a ride-hailing project. I wrote the requirements, helped choose AWS services, set up the repository and contracts between services, and worked on the container, database and cluster setup. I also worked with the team on the workshop documentation.
+During the First Cloud AI Journey Workforce Bootcamp, I led a team of five on RideNow, a ride-hailing project. In the first weeks I wrote the requirements with the team, split the system into seven services and helped choose the AWS services. Then I set up the repository, the API contracts and events, and the local Docker Compose environment, so everyone could build in parallel. On the cloud side I built the network, ECR, the databases, the messaging layer, the EKS cluster on Fargate, and the CloudFront hosting, mostly with CloudFormation. At the end I turned all of it into step-by-step console guides, split them between my teammates, and reviewed their pages for the workshop.
 
-Before this I had only used AWS from the console, one service at a time. Now I can read a template, explain why a service is in the architecture, and tell what it costs when it is left running. Being the lead taught me a different lesson: the work is not done until someone else can pick it up without asking me.
+Before this I had only used AWS from the console, one service at a time. Now I can read a template, explain why a service is in the architecture, and tell what it costs when it is left running. I also got used to debugging in a calmer way: reading the stack events or the pod status first, instead of guessing. Being the lead taught me a different lesson: the work is not done until someone else can pick it up without asking me.
 
-I rated myself on the criteria below.
+Looking back, I am happiest that the whole environment can be deleted and rebuilt from the written steps, and that the final bill matched my estimate. I rated myself on the criteria below.
 
 | No. | Criteria                            | Description                                                                                      | Good | Fair | Average |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | ---- | ---- | ------- |
@@ -29,5 +29,6 @@ I rated myself on the criteria below.
 
 ### Needs Improvement
 
-* Planning and timelines were difficult for me, and the work did not always flow smoothly. Next time, I want to break the work into smaller tasks, allow more time for unexpected problems, and check progress with the team more often.
+* Planning and timelines were difficult for me, and the work did not always flow smoothly. My first requirement list was far too big, I underestimated the cost of the NAT gateway, and some tasks such as the EKS DNS problem took half a day longer than planned. Next time, I want to break the work into smaller tasks, allow more time for unexpected problems, and check progress with the team more often.
 * I also want to communicate changes to the plan earlier, so the team can adjust together.
+* My discipline was only fair. I sometimes jumped to the next task before writing down what I had just done, and I had to go back and recover the steps later. I want to write notes as I go.

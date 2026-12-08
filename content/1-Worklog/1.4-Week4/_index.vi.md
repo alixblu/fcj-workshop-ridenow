@@ -24,16 +24,18 @@ pre: " <b> 1.4. </b> "
 ### Kết quả tuần 4:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Build xong bảy image. Hai image nặng hơn một gigabyte nên cả nhóm cắt bớt.
+<br>&emsp;&emsp;○ Cùng các bạn xem lại từng Dockerfile để image nhỏ gọn và chạy bằng user thường, rồi build cả bảy image ở local. Hai image nặng hơn một gigabyte nên cả nhóm cắt bớt.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Thiết kế mạng xong. Mình đã đánh giá thấp chi phí NAT gateway mỗi giờ, nên ghi nó vào phần ghi chú ngân sách.
+<br>&emsp;&emsp;○ Thiết kế mạng: một VPC, hai public subnet và hai private subnet trải trên hai Availability Zone, mỗi zone một NAT gateway. Mình cũng viết rule security group cho cluster và các database.
+<br>&emsp;&emsp;○ Mình đã đánh giá thấp chi phí NAT gateway mỗi giờ, nên ghi nó vào phần ghi chú ngân sách.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Template đầu tiên lỗi ba lần vì thiếu dependency và sai ARN của policy. Từ đó mình đọc CloudFormation events trước khi đoán mò.
+<br>&emsp;&emsp;○ Viết các CloudFormation template đầu tiên, cho mạng và IAM role của cluster. Template đầu lỗi ba lần vì thiếu dependency và sai ARN của policy. Từ đó mình đọc stack events trước khi đoán mò.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Image đã nằm trong ECR và có tag.
+<br>&emsp;&emsp;○ Viết template ECR gồm bảy repository, quét khi push và lifecycle rule, rồi đẩy những image đầu tiên lên. Image đã nằm trong ECR và có tag.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Một quy tắc đặt tên giúp tránh rất nhiều nhầm lẫn về sau, khi các trang workshop phải gọi tên từng tài nguyên.
+<br>&emsp;&emsp;○ Chốt một quy tắc đặt tên để mọi tài nguyên có dạng `ridenow-prod-...`. Nó giúp tránh rất nhiều nhầm lẫn về sau, khi các trang workshop phải gọi tên từng tài nguyên.
+<br>&emsp;&emsp;○ Họp tiến độ hằng tuần với mentor và mình cập nhật lại kế hoạch.

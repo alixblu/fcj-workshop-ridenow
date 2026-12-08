@@ -23,16 +23,17 @@ pre: " <b> 1.5. </b> "
 ### Week 5 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ First database up. Multi-AZ takes a long time to create, so I learned to start it and do something else.
+<br>&emsp;&emsp;○ Created the KMS key, the DB subnet group and the first RDS PostgreSQL instance by hand. I checked that it only accepts traffic from inside the VPC. Multi-AZ takes a long time to create, so I learned to start it and do something else.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ Six databases, six secrets, zero passwords in our notes.
+<br>&emsp;&emsp;○ Created the other five databases and used RDS-managed master secrets in Secrets Manager. Six databases, six secrets, and nobody ever typed or saw a password.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ A message did not arrive because my queue policy had the wrong topic ARN. The dead-letter queue helped me notice it.
+<br>&emsp;&emsp;○ Built the SNS topic, three queues with dead-letter queues, and the subscriptions with filters. A message did not arrive because my queue policy had the wrong topic ARN. The dead-letter queue helped me notice it. After the fix, only the topic can send to the queues.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Cache reachable from the cluster security group only.
+<br>&emsp;&emsp;○ Created the Valkey replication group for live driver state, geo lookup and the location stream. I opened the security group rules so the cache is reachable from the cluster security group only.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ Events flow the way we drew them on the whiteboard in week 2, which felt very good.
+<br>&emsp;&emsp;○ Sent test events through the topic and watched them land in the right queues. They flow the way we drew them on the whiteboard in week 2, which felt very good.
+<br>&emsp;&emsp;○ Also reviewed the Week 5 workshop pages that Hào and Thuận had started.

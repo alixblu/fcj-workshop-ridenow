@@ -23,16 +23,17 @@ pre: " <b> 1.3. </b> "
 ### Week 3 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ Simple branch rules and small pull requests. It saved us a lot of merge pain later.
+<br>&emsp;&emsp;○ Set up the repository layout, simple branch rules and the habit of small pull requests. I also wrote a short guide on how each service should be structured. It saved us a lot of merge pain later.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ The contracts were the most useful document of the week, because the teammates could build without waiting for each other.
+<br>&emsp;&emsp;○ Wrote the API contract for each service and defined the event names and what each event carries. This was the most useful document of the week, because teammates could build their services without waiting for each other, and the frontend knew what to expect.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ One schema file for every database. Reviewing them one by one with each person took a long day, but it caught two services that wanted to read each other's tables.
+<br>&emsp;&emsp;○ Drew the schema for every database and kept them all in one DBML file. Reviewing them one by one with each person took a long day, but it caught two services that wanted to read each other's tables.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ LocalStack let us test the event flow without spending a cent on AWS.
+<br>&emsp;&emsp;○ Wrote the Docker Compose setup: one PostgreSQL per service, Valkey, and LocalStack to fake SNS and SQS. It let us test the event flow without spending a cent on AWS.
+<br>&emsp;&emsp;○ Spent the rest of the day helping teammates get their service to start in a container.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ First full local run. Three services failed to start because of wrong environment variables. We fixed them before lunch and wrote the names down for the guides.
+<br>&emsp;&emsp;○ Reviewed the first pull requests, then ran the whole system locally for the first time. Three services failed to start because of wrong environment variables. We fixed them before lunch and wrote the names down for the guides.

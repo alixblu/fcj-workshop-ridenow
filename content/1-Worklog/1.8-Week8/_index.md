@@ -23,16 +23,17 @@ pre: " <b> 1.8. </b> "
 ### Week 8 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ Four pages came back with good detail. Most comments were about missing "why" sentences.
+<br>&emsp;&emsp;○ Reviewed the pages from Nhi, Hào, Thuận and Đào. They came back with good detail, and most of my comments were about missing "why" sentences.
+<br>&emsp;&emsp;○ Wrote the overview, prerequisites and cleanup pages myself and collected the final architecture diagram from Hào.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ One template for every page made the whole workshop read like one document.
+<br>&emsp;&emsp;○ Fixed the comments and put all pages into one template and one naming style, so the workshop reads like one document. Then I ran the content check script and fixed everything it listed.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ The clean-account test found three places where a step assumed something from an earlier page. All fixed.
+<br>&emsp;&emsp;○ Followed the whole workshop in a clean test account, step by step, like a new reader. It found three places where a step assumed something from an earlier page. I rewrote every step that confused me.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Everything deleted, and the bill matched my estimate.
+<br>&emsp;&emsp;○ Finished the proposal and the worklog, then deleted all the AWS resources. The bill matched my estimate.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ The site builds, the team is happy, and I learned that leading means writing things down so others can move without me.
+<br>&emsp;&emsp;○ Final check of the site build, then a retrospective with the team on what worked and what we would change. The site builds, the team is happy, and I learned that leading means writing things down so others can move without me.

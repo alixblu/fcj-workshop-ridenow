@@ -23,16 +23,19 @@ pre: " <b> 1.6. </b> "
 ### Kết quả tuần 6:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Tạo xong cluster. Control plane mất khoảng mười phút và mình ngồi nhìn màn hình gần hết thời gian đó.
+<br>&emsp;&emsp;○ Tạo cluster cùng KMS key để mã hóa secret và ba Fargate profile. Control plane mất khoảng mười phút và mình ngồi nhìn màn hình gần hết thời gian đó. Xong mình kết nối vào xem mặc định đang chạy những gì.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Dịch vụ DNS nội bộ của cluster cứ Pending cho tới khi mình patch cho Fargate. Mình mất nửa ngày mới tìm ra.
+<br>&emsp;&emsp;○ Dịch vụ DNS nội bộ của cluster cứ Pending cho tới khi mình patch cho chạy trên Fargate. Mình mất nửa ngày mới tìm ra.
+<br>&emsp;&emsp;○ Sau đó mình tạo nhà cung cấp danh tính IAM OIDC và các IAM role cho service account trong namespace ridenow.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Load balancer controller và secrets operator đã chạy. Mình học được rằng IAM role phải tồn tại trước khi cài các operator.
+<br>&emsp;&emsp;○ Cài controller tạo Application Load Balancer và operator đồng bộ giá trị từ Secrets Manager vào cluster. Mình học được rằng IAM role phải tồn tại trước khi cài các operator.
+<br>&emsp;&emsp;○ Mở rule security group cho cổng database 5432 và cổng cache 6379.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Ban đầu pod không đọc được secret của database. Nguyên nhân là thiếu một rule security group và sai tên service account.
+<br>&emsp;&emsp;○ Deploy bảy service rồi đi xử lý những pod bị Pending hoặc crash. Có pod ban đầu không đọc được secret của database. Nguyên nhân là thiếu một rule security group và sai tên service account.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ API test chạy qua ALB thành công. Mình mừng, rồi lập tức nghĩ đến hóa đơn và viết ghi chú dọn dẹp.
+<br>&emsp;&emsp;○ Tạo Ingress, chờ ALB và chạy API test qua nó. Test đã qua. Mình mừng, rồi lập tức nghĩ đến hóa đơn và viết ghi chú dọn dẹp.
+<br>&emsp;&emsp;○ Mình cũng ghi lại mọi lệnh đã chạy được theo thứ tự, về sau thành nền cho các guide.

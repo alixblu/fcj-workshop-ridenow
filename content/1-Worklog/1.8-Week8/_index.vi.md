@@ -23,16 +23,17 @@ pre: " <b> 1.8. </b> "
 ### Kết quả tuần 8:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Bốn trang gửi về khá chi tiết. Hầu hết góp ý là về những câu giải thích "vì sao" còn thiếu.
+<br>&emsp;&emsp;○ Review các trang của Nhi, Hào, Thuận và Đào. Các trang gửi về khá chi tiết, và hầu hết góp ý của mình là về những câu giải thích "vì sao" còn thiếu.
+<br>&emsp;&emsp;○ Mình tự viết các trang tổng quan, điều kiện cần và dọn dẹp, và lấy sơ đồ kiến trúc cuối từ Hào.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Một template cho mọi trang khiến cả workshop đọc như một tài liệu duy nhất.
+<br>&emsp;&emsp;○ Sửa theo góp ý và đưa mọi trang về một template, một kiểu đặt tên, nên cả workshop đọc như một tài liệu duy nhất. Sau đó mình chạy script kiểm tra nội dung và sửa hết những gì nó liệt kê.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Lần chạy thử trên tài khoản sạch tìm ra ba chỗ mà một bước ngầm giả định thứ có từ trang trước. Đã sửa hết.
+<br>&emsp;&emsp;○ Làm theo toàn bộ workshop trên một tài khoản test sạch, từng bước như một người đọc mới. Tìm ra ba chỗ mà một bước ngầm giả định thứ có từ trang trước. Mình viết lại mọi bước gây khó hiểu.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Xóa sạch mọi thứ, và hóa đơn khớp với ước tính của mình.
+<br>&emsp;&emsp;○ Hoàn thành proposal và worklog, rồi xóa toàn bộ tài nguyên AWS. Hóa đơn khớp với ước tính của mình.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Site build được, cả nhóm vui, và mình học được rằng làm trưởng nhóm là ghi mọi thứ ra để người khác làm tiếp mà không cần mình.
+<br>&emsp;&emsp;○ Kiểm tra lần cuối việc build site, rồi họp nhìn lại cùng team xem điều gì ổn, điều gì sẽ đổi. Site build được, cả nhóm vui, và mình học được rằng làm trưởng nhóm là ghi mọi thứ ra để người khác làm tiếp mà không cần mình.

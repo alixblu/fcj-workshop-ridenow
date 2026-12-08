@@ -24,17 +24,20 @@ pre: " <b> 1.1. </b> "
 ### Week 1 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ Met everyone and set up the repository and group chat.
+<br>&emsp;&emsp;○ Met the mentors and the other four members for the first time. We went through the rules and the schedule up to 5 December, and agreed how we would report progress each week.
+<br>&emsp;&emsp;○ Created the group chat and the team repository, so from day one everything lived in one place.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ Account, MFA, admin user and budget alarm were ready before I touched any other service.
+<br>&emsp;&emsp;○ Made my AWS account, turned on MFA for the root user and created an admin IAM user for daily work, so I never log in as root again.
+<br>&emsp;&emsp;○ Set up a budget and a billing alarm before touching any other service. Reading about Regions and Availability Zones that afternoon was much easier with the account already in front of me.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ VPC finally made sense after I drew it on paper and then built it by hand once.
+<br>&emsp;&emsp;○ VPC was confusing at first: subnets, route tables, internet gateway, NAT gateway. It only made sense after I drew it on paper and then built a small one by hand in the console.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Understood why we should never put access keys in code, which later shaped how the whole project handles credentials.
+<br>&emsp;&emsp;○ Went through IAM users, roles and policies. The main lesson was why a role is safer than an access key. We never put keys in code, and that later shaped how the whole project handles credentials.
+<br>&emsp;&emsp;○ Everyone also wrote down two or three project ideas for the next day.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ The team chose RideNow. Ride-hailing felt right because it needs many services talking to each other, which is a good reason to use AWS properly.
-<br>&emsp;&emsp;○ I took the lead role. It felt a bit scary, so I wrote down what I needed to decide next week.
+<br>&emsp;&emsp;○ We compared the ideas by two questions: can we finish it in eight weeks, and does it use enough AWS services. The team chose a ride-hailing platform and called it RideNow, because it needs many services talking to each other.
+<br>&emsp;&emsp;○ I took the lead role and the cloud side. It felt a bit scary, so I wrote down what I needed to decide next week.

@@ -24,16 +24,21 @@ pre: " <b> 1.2. </b> "
 ### Kết quả tuần 2:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Danh sách yêu cầu đầu tiên quá lớn. Cắt bớt tính năng khó hơn mình nghĩ nhiều so với việc viết ra chúng.
+<br>&emsp;&emsp;○ Viết ra những gì rider, tài xế và admin cần làm được. Danh sách đầu tiên quá lớn cho tám tuần, và cắt tính năng khó hơn mình nghĩ nhiều so với việc viết ra chúng.
+<br>&emsp;&emsp;○ Cuối ngày cả nhóm còn một bản nhỏ hơn mà thật sự làm được.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Bảy service, mỗi service một database. Nghe thì nhiều cho năm người, nhưng mỗi service đều nhỏ.
+<br>&emsp;&emsp;○ Tách hệ thống thành bảy service: user, driver, trip, payment, matching, notification và một realtime gateway. Mỗi service có database riêng.
+<br>&emsp;&emsp;○ Nghe thì nhiều cho năm người, nhưng mỗi service đều nhỏ.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Có một quy tắc ai cũng nhớ được: nếu bên gọi cần câu trả lời để đi tiếp thì gọi HTTP, còn nếu chỉ là một việc vừa xảy ra và bên khác có thể phản ứng sau thì phát sự kiện.
+<br>&emsp;&emsp;○ Phân loại cuộc gọi nào cần trả lời ngay qua HTTP, việc nào nên là sự kiện. Quy tắc ai cũng nhớ được: nếu bên gọi cần câu trả lời để đi tiếp thì gọi HTTP, còn nếu chỉ là một việc vừa xảy ra và bên khác có thể phản ứng sau thì phát sự kiện.
+<br>&emsp;&emsp;○ Viết luôn danh sách sự kiện để không ai phải đoán.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Chọn EKS trên Fargate để không ai phải vá server. Mình biết đây sẽ là phần khó nhất với mình, nhưng cũng là phần học được nhiều nhất.
+<br>&emsp;&emsp;○ So sánh EC2, Fargate và EKS rồi chọn EKS trên Fargate để không ai phải vá server. Mình vẽ sơ đồ kiến trúc đầu tiên gồm VPC, private subnet, RDS, cache và load balancer.
+<br>&emsp;&emsp;○ Mình biết EKS sẽ là phần khó nhất với mình, nhưng cũng là phần học được nhiều nhất.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Cuối ngày ai cũng biết phần việc của mình. Mentor nhắc cả nhóm nghĩ đến chi phí từ sớm nên mình thêm việc đó vào danh sách.
+<br>&emsp;&emsp;○ Các bạn nhận service, mình nhận phần cloud và điều phối. Mình viết kế hoạch tám tuần rồi xem lại cùng mentor.
+<br>&emsp;&emsp;○ Mentor nhắc cả nhóm nghĩ đến chi phí từ sớm nên mình thêm việc đó vào danh sách.

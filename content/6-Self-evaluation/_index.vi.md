@@ -6,11 +6,11 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong chương trình First Cloud AI Journey Workforce Bootcamp, mình làm trưởng nhóm năm người của dự án RideNow, một ứng dụng gọi xe. Mình viết yêu cầu, cùng team chọn các service AWS, dựng repository và các contract giữa các service, sau đó làm phần container, database và cluster. Mình cũng cùng các bạn viết tài liệu workshop.
+Trong chương trình First Cloud AI Journey Workforce Bootcamp, mình làm trưởng nhóm năm người của dự án RideNow, một ứng dụng gọi xe. Những tuần đầu mình cùng team viết yêu cầu, tách hệ thống thành bảy service và chọn các service AWS. Sau đó mình dựng repository, các API contract và sự kiện, cùng môi trường Docker Compose ở local để mọi người làm song song được. Về phía cloud, mình làm mạng, ECR, database, messaging, cluster EKS trên Fargate và phần hosting CloudFront, phần lớn bằng CloudFormation. Cuối cùng mình chuyển tất cả thành các guide console từng bước, chia cho các bạn và review các trang workshop của họ.
 
-Trước đây mình chỉ dùng AWS trên console, từng service một. Giờ mình đọc được template, giải thích được vì sao một service nằm trong kiến trúc và biết nó tốn bao nhiêu nếu để chạy quên. Làm trưởng nhóm cho mình một bài học khác: việc chưa xong cho đến khi người khác làm tiếp được mà không cần hỏi mình.
+Trước đây mình chỉ dùng AWS trên console, từng service một. Giờ mình đọc được template, giải thích được vì sao một service nằm trong kiến trúc và biết nó tốn bao nhiêu nếu để chạy quên. Mình cũng quen cách gỡ lỗi bình tĩnh hơn: đọc stack events hoặc trạng thái pod trước, thay vì đoán mò. Làm trưởng nhóm cho mình một bài học khác: việc chưa xong cho đến khi người khác làm tiếp được mà không cần hỏi mình.
 
-Mình tự đánh giá theo các tiêu chí dưới đây.
+Nhìn lại, mình vui nhất vì cả môi trường có thể xóa và dựng lại theo các bước đã viết, và hóa đơn cuối khớp với ước tính của mình. Mình tự đánh giá theo các tiêu chí dưới đây.
 
 | STT | Tiêu chí                            | Mô tả                                                                                            | Tốt | Khá | Trung bình |
 | --- | ----------------------------------- | ------------------------------------------------------------------------------------------------ | --- | --- | ---------- |
@@ -29,5 +29,6 @@ Mình tự đánh giá theo các tiêu chí dưới đây.
 
 ### Cần cải thiện
 
-* Mình chưa giỏi lập kế hoạch và sắp xếp timeline nên công việc chưa phải lúc nào cũng diễn ra suôn sẻ. Lần sau mình muốn chia việc nhỏ hơn, dành thêm thời gian cho những vấn đề phát sinh và trao đổi tiến độ với team thường xuyên hơn.
+* Mình chưa giỏi lập kế hoạch và sắp xếp timeline nên công việc chưa phải lúc nào cũng diễn ra suôn sẻ. Danh sách yêu cầu đầu tiên của mình quá lớn, mình đánh giá thấp chi phí NAT gateway, và có việc như lỗi DNS trên EKS tốn thêm nửa ngày so với dự tính. Lần sau mình muốn chia việc nhỏ hơn, dành thêm thời gian cho những vấn đề phát sinh và trao đổi tiến độ với team thường xuyên hơn.
 * Mình cũng muốn thông báo sớm hơn khi kế hoạch thay đổi để cả nhóm cùng điều chỉnh.
+* Kỷ luật của mình mới ở mức khá. Có lúc mình chuyển sang việc tiếp theo trước khi ghi lại việc vừa làm, rồi phải quay lại tìm lại các bước. Mình muốn ghi chú ngay trong lúc làm.

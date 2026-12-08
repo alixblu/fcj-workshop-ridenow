@@ -23,16 +23,18 @@ pre: " <b> 1.7. </b> "
 ### Week 7 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ The site opened through CloudFront on the first try after I fixed the origin path.
+<br>&emsp;&emsp;○ Created the private S3 bucket, origin access control and the CloudFront distribution, and routed `/api/*` and `/live*` to the load balancer. The site opened through CloudFront on the first try after I fixed the origin path.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ The publish workflow authenticates with the IAM OIDC identity provider and assumes the role scoped to the prod environment. No keys needed. I liked how clean that felt.
+<br>&emsp;&emsp;○ Set up the publish workflow. It authenticates with the IAM OIDC identity provider and assumes a role scoped to the prod environment, so no access keys are needed. I tested a publish and a rollback. I liked how clean that felt.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ The first teardown left a load balancer behind, which blocked deleting the VPC. I fixed the order and wrote it down in bold.
+<br>&emsp;&emsp;○ Wrote the teardown order and tested it on a full environment. The first teardown left a load balancer behind, which blocked deleting the VPC. I fixed the order and wrote it down in bold.
+<br>&emsp;&emsp;○ Then I rebuilt everything from scratch to prove the steps can be repeated.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Everyone got a clear piece of the guides. Splitting by layer made it easy to say who owns what.
+<br>&emsp;&emsp;○ Wrote the eight console guides from my CloudFormation templates, one per layer, and handed them out: Nhi took IAM, network and ECR, Hào took data, Thuận took messaging and Đào took the EKS cluster and add-ons. Splitting by layer made it easy to say who owns what.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ The script already caught a few missing names in the first drafts.
+<br>&emsp;&emsp;○ Wrote a checking script for the guides. It already caught a few missing names in the first drafts.
+<br>&emsp;&emsp;○ Answered the first questions from teammates who had started their pages.

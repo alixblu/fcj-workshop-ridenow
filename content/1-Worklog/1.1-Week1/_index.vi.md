@@ -24,17 +24,20 @@ pre: " <b> 1.1. </b> "
 ### Kết quả tuần 1:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Gặp mọi người, dựng repository và nhóm chat.
+<br>&emsp;&emsp;○ Lần đầu gặp mentor và bốn bạn còn lại. Cả nhóm đọc qua nội quy, lịch đến ngày 05/12 và thống nhất cách báo cáo tiến độ mỗi tuần.
+<br>&emsp;&emsp;○ Lập nhóm chat và repository chung, để ngay từ ngày đầu mọi thứ nằm cùng một chỗ.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Tài khoản, MFA, admin user và cảnh báo ngân sách đã xong trước khi đụng tới bất kỳ dịch vụ nào khác.
+<br>&emsp;&emsp;○ Tạo tài khoản AWS, bật MFA cho root và làm một admin user để dùng hằng ngày, từ giờ khỏi đăng nhập bằng root nữa.
+<br>&emsp;&emsp;○ Cài budget và cảnh báo hóa đơn trước khi đụng tới dịch vụ nào khác. Chiều đó đọc về Region và Availability Zone thấy dễ hơn hẳn vì tài khoản đã sẵn trước mặt.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Mình chỉ thật sự hiểu VPC sau khi vẽ ra giấy rồi tự dựng bằng tay một lần.
+<br>&emsp;&emsp;○ VPC lúc đầu rối thật: subnet, route table, internet gateway, NAT gateway. Mình chỉ hiểu sau khi vẽ ra giấy rồi tự dựng một cái nhỏ bằng tay trên console.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Hiểu vì sao không bao giờ để access key trong code, và điều này về sau định hình cách cả dự án xử lý thông tin xác thực.
+<br>&emsp;&emsp;○ Học IAM: user, role, policy. Điều rút ra là vì sao role an toàn hơn access key. Cả nhóm không để key trong code, và điều này về sau định hình cách cả dự án xử lý thông tin xác thực.
+<br>&emsp;&emsp;○ Mỗi người cũng ghi ra hai, ba ý tưởng dự án cho ngày hôm sau.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Nhóm chọn RideNow. Gọi xe hợp vì cần nhiều dịch vụ nói chuyện với nhau, một lý do tốt để dùng AWS cho nghiêm túc.
-<br>&emsp;&emsp;○ Mình nhận vai trò trưởng nhóm. Hơi run nên mình ghi sẵn những việc cần quyết định trong tuần sau.
+<br>&emsp;&emsp;○ Cả nhóm so các ý tưởng theo hai câu hỏi: tám tuần có làm xong không, và có dùng đủ nhiều dịch vụ AWS không. Cuối cùng chọn nền tảng gọi xe, đặt tên RideNow, vì nó cần nhiều dịch vụ nói chuyện với nhau.
+<br>&emsp;&emsp;○ Mình nhận làm trưởng nhóm và phụ trách phần cloud. Hơi run nên mình ghi sẵn những việc cần quyết định trong tuần sau.

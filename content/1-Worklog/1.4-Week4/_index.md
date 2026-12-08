@@ -24,16 +24,18 @@ pre: " <b> 1.4. </b> "
 ### Week 4 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ Seven images built. Two of them were over a gigabyte, so we trimmed them.
+<br>&emsp;&emsp;○ Went through each Dockerfile with the teammates so images stay small and run as a normal user, then built all seven locally. Two of them were over a gigabyte, so we trimmed them.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ Network design done. I underestimated how much a NAT gateway costs per hour, so I wrote it into the budget notes.
+<br>&emsp;&emsp;○ Designed the network: one VPC, two public and two private subnets across two Availability Zones, and a NAT gateway per zone. I also wrote the security group rules for the cluster and the databases.
+<br>&emsp;&emsp;○ I underestimated how much a NAT gateway costs per hour, so I wrote it into the budget notes.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ My first template failed three times because of a missing dependency and a wrong policy ARN. After that I started reading CloudFormation events before guessing.
+<br>&emsp;&emsp;○ Wrote my first CloudFormation templates, for the network and the cluster IAM roles. The first one failed three times because of a missing dependency and a wrong policy ARN. After that I started reading the stack events before guessing.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Images are in ECR and tagged.
+<br>&emsp;&emsp;○ Wrote the ECR template with seven repositories, scan on push and a lifecycle rule, then pushed the first images. They are in ECR and tagged.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ A single naming rule saved us from a lot of confusion later when the workshop pages had to name every resource.
+<br>&emsp;&emsp;○ Agreed on one naming rule so every resource is called `ridenow-prod-...`. It saved us from a lot of confusion later, when the workshop pages had to name every resource.
+<br>&emsp;&emsp;○ Weekly check-in with the mentor, and I updated the plan.

@@ -24,16 +24,21 @@ pre: " <b> 1.2. </b> "
 ### Week 2 Achievements:
 
 &emsp;◉ Monday:
-<br>&emsp;&emsp;○ Our first requirement list was far too big. Cutting features was harder than writing them.
+<br>&emsp;&emsp;○ Wrote down what riders, drivers and admins need to do. The first list was far too big for eight weeks, and cutting features was harder than writing them.
+<br>&emsp;&emsp;○ We ended the day with a smaller version we could actually build.
 
 &emsp;◉ Tuesday:
-<br>&emsp;&emsp;○ Seven services with their own databases. It sounded like a lot for five people, but each service stays small.
+<br>&emsp;&emsp;○ Split the system into seven services: user, driver, trip, payment, matching, notification and a realtime gateway. Each one owns its own database.
+<br>&emsp;&emsp;○ Seven services sounded like a lot for five people, but each one stays small.
 
 &emsp;◉ Wednesday:
-<br>&emsp;&emsp;○ Got a rule everyone can remember: if the caller needs the answer to continue, call over HTTP. If something just happened and others can react later, publish an event.
+<br>&emsp;&emsp;○ Sorted out which calls need a direct HTTP response and which things should be events. The rule everyone can remember: if the caller needs the answer to continue, call over HTTP. If something just happened and others can react later, publish an event.
+<br>&emsp;&emsp;○ Wrote the list of events so nobody had to guess.
 
 &emsp;◉ Thursday:
-<br>&emsp;&emsp;○ Chose EKS on Fargate so nobody has to patch servers. I knew it would be the hardest part for me, but also the part I would learn the most from.
+<br>&emsp;&emsp;○ Compared EC2, Fargate and EKS, and chose EKS on Fargate so nobody has to patch servers. I drew the first architecture diagram with the VPC, private subnets, RDS, a cache and a load balancer.
+<br>&emsp;&emsp;○ I knew EKS would be the hardest part for me, but also the part I would learn the most from.
 
 &emsp;◉ Friday:
-<br>&emsp;&emsp;○ Everyone knew their part by the end of the day. The mentor asked us to think about cost early, so I added it to my list.
+<br>&emsp;&emsp;○ Teammates took the services, and I took the cloud side and the lead. I wrote the eight-week plan and reviewed it with the mentor.
+<br>&emsp;&emsp;○ The mentor asked us to think about cost early, so I added it to my list.

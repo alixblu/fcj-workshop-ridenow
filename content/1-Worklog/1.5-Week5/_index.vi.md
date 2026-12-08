@@ -23,16 +23,17 @@ pre: " <b> 1.5. </b> "
 ### Kết quả tuần 5:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Database đầu tiên chạy. Multi-AZ tạo rất lâu, nên mình học cách bấm tạo rồi đi làm việc khác.
+<br>&emsp;&emsp;○ Tạo KMS key, DB subnet group và database RDS PostgreSQL đầu tiên bằng tay, rồi kiểm tra nó chỉ nhận kết nối từ bên trong VPC. Multi-AZ tạo rất lâu, nên mình học cách bấm tạo rồi đi làm việc khác.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Sáu database, sáu secret, không có mật khẩu nào nằm trong ghi chú của nhóm.
+<br>&emsp;&emsp;○ Tạo năm database còn lại và dùng master secret do RDS quản lý trong Secrets Manager. Sáu database, sáu secret, và không ai phải gõ hay nhìn thấy mật khẩu.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Một tin nhắn không đến nơi vì queue policy của mình ghi sai ARN của topic. Dead-letter queue giúp mình nhận ra lỗi này.
+<br>&emsp;&emsp;○ Dựng SNS topic, ba queue kèm dead-letter queue và các subscription có filter. Một tin nhắn không đến nơi vì queue policy của mình ghi sai ARN của topic. Dead-letter queue giúp mình nhận ra lỗi này. Sửa xong thì chỉ topic mới gửi được vào queue.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Cache chỉ truy cập được từ security group của cluster.
+<br>&emsp;&emsp;○ Tạo Valkey replication group cho trạng thái tài xế realtime, tra cứu theo vị trí và luồng vị trí. Mình mở rule security group để cache chỉ truy cập được từ security group của cluster.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Sự kiện chảy đúng như hình vẽ trên bảng ở tuần 2, cảm giác rất đã.
+<br>&emsp;&emsp;○ Gửi sự kiện thử qua topic và xem chúng vào đúng queue. Sự kiện chảy đúng như hình vẽ trên bảng ở tuần 2, cảm giác rất đã.
+<br>&emsp;&emsp;○ Mình cũng xem lại các trang workshop tuần 5 mà Hào và Thuận bắt đầu viết.

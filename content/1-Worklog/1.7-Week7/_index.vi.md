@@ -23,16 +23,18 @@ pre: " <b> 1.7. </b> "
 ### Kết quả tuần 7:
 
 &emsp;◉ Thứ Hai:
-<br>&emsp;&emsp;○ Site mở được qua CloudFront ngay lần đầu sau khi mình sửa origin path.
+<br>&emsp;&emsp;○ Tạo S3 bucket private, origin access control và CloudFront distribution, rồi chuyển `/api/*` và `/live*` về load balancer. Site mở được qua CloudFront ngay lần đầu sau khi mình sửa origin path.
 
 &emsp;◉ Thứ Ba:
-<br>&emsp;&emsp;○ Quy trình publish xác thực với nhà cung cấp danh tính OIDC của IAM và assume role giới hạn ở môi trường prod. Không cần key. Mình thích cảm giác gọn gàng đó.
+<br>&emsp;&emsp;○ Dựng quy trình publish. Nó xác thực với nhà cung cấp danh tính OIDC của IAM và assume một role giới hạn ở môi trường prod, nên không cần access key. Mình đã thử publish và rollback. Mình thích cảm giác gọn gàng đó.
 
 &emsp;◉ Thứ Tư:
-<br>&emsp;&emsp;○ Lần xóa đầu tiên còn sót một load balancer nên không xóa được VPC. Mình sửa thứ tự và ghi chú in đậm.
+<br>&emsp;&emsp;○ Viết thứ tự xóa tài nguyên và thử trên một môi trường đầy đủ. Lần xóa đầu còn sót một load balancer nên không xóa được VPC. Mình sửa thứ tự và ghi chú in đậm.
+<br>&emsp;&emsp;○ Sau đó mình dựng lại toàn bộ từ đầu để chắc các bước lặp lại được.
 
 &emsp;◉ Thứ Năm:
-<br>&emsp;&emsp;○ Ai cũng có phần guide rõ ràng. Chia theo tầng giúp dễ nói ai sở hữu phần nào.
+<br>&emsp;&emsp;○ Viết tám guide console từ các CloudFormation template của mình, mỗi tầng một guide, rồi chia: Nhi lấy IAM, mạng và ECR, Hào lấy dữ liệu, Thuận lấy messaging, Đào lấy cluster EKS và các add-on. Chia theo tầng giúp dễ nói ai sở hữu phần nào.
 
 &emsp;◉ Thứ Sáu:
-<br>&emsp;&emsp;○ Script đã bắt được vài tên bị thiếu trong các bản nháp đầu.
+<br>&emsp;&emsp;○ Viết script kiểm tra guide. Nó đã bắt được vài tên bị thiếu trong các bản nháp đầu.
+<br>&emsp;&emsp;○ Mình cũng trả lời những câu hỏi đầu tiên của các bạn khi bắt đầu viết trang của mình.
